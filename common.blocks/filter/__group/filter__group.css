@@ -1,0 +1,9 @@
+.filter__group {
+  padding: 16px 0;
+  border-top: 1px solid #edf2f7;
+}
+
+.filter__group:first-of-type {
+  padding-top: 0;
+  border-top: 0;
+}

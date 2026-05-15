@@ -1,0 +1,4 @@
+.page__layout {
+  grid-template-columns: 1fr;
+  gap: 20px;
+}

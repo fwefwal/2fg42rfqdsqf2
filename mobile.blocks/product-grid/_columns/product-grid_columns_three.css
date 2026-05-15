@@ -1,0 +1,3 @@
+.product-grid_columns_three .product-grid__list {
+  grid-template-columns: minmax(0, 100%);
+}

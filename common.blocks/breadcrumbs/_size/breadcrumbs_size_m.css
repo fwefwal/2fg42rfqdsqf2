@@ -1,0 +1,8 @@
+.breadcrumbs_size_m {
+  font-size: 14px;
+  line-height: 1.4;
+}
+
+.breadcrumbs_size_m .breadcrumbs__separator {
+  font-size: 13px;
+}

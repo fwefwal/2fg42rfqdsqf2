@@ -1,0 +1,3 @@
+.page__sidebar {
+  width: calc(100vw - 28px);
+}

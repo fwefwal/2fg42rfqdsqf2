@@ -1,0 +1,15 @@
+.product-card__button {
+  width: 100%;
+  border: 0;
+  border-radius: 7px;
+  background: #2563eb;
+  color: #ffffff;
+  font-size: 15px;
+  line-height: 1.2;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.product-card__button:hover {
+  background: #1d4ed8;
+}

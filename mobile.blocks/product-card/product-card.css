@@ -1,0 +1,4 @@
+.product-card {
+  width: calc(100vw - 28px);
+  max-width: calc(100vw - 28px);
+}

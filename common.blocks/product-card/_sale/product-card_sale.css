@@ -1,0 +1,8 @@
+.product-card_sale {
+  border-color: #bfdbfe;
+}
+
+.product-card_sale .product-card__badge {
+  background: #dc2626;
+  color: #ffffff;
+}

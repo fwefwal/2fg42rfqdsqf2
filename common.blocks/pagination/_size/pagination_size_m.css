@@ -1,0 +1,10 @@
+.pagination_size_m {
+  font-size: 14px;
+}
+
+.pagination_size_m .pagination__link,
+.pagination_size_m .pagination__current,
+.pagination_size_m .pagination__ellipsis {
+  min-width: 38px;
+  min-height: 38px;
+}

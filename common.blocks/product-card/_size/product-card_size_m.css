@@ -1,0 +1,7 @@
+.product-card_size_m .product-card__content {
+  padding: 16px;
+}
+
+.product-card_size_m .product-card__button {
+  min-height: 42px;
+}

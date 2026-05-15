@@ -1,0 +1,6 @@
+.pagination__ellipsis {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #64748b;
+}

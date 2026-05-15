@@ -1,0 +1,10 @@
+.product-card__image {
+  display: block;
+  box-sizing: border-box;
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
+  height: 100%;
+  padding: 8px;
+  object-fit: cover;
+}

@@ -1,0 +1,16 @@
+.pagination__link {
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid #dbe3ef;
+  border-radius: 7px;
+  background: #ffffff;
+  color: #2563eb;
+  text-decoration: none;
+  font-weight: 700;
+}
+
+.pagination__link:hover {
+  border-color: #2563eb;
+}
